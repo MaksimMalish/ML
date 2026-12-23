@@ -1,17 +1,17 @@
 # ML
 
-Учебные лабораторные работы по машинному обучению: Python, EDA, графика, классификация, деревья решений, ансамбли, снижение размерности, CNN и GAN.
+Course lab assignments for a machine learning class. The repository contains code, reports, task sheets, and theory materials for each lab.
 
-| Папка | Тема |
+| Folder | Topic |
 | --- | --- |
-| `ML/lab01_python_basics` | Основы Python |
-| `ML/lab02_EDA` | Разведочный анализ данных |
-| `ML/lab03_GDA` | Графический анализ данных |
-| `ML/lab04_classification` | Классификация |
-| `ML/lab05_DT` | Деревья решений |
-| `ML/lab06_ensemble` | Ансамбли моделей |
-| `ML/lab07_DR` | Снижение размерности |
-| `ML/lab08_CNN` | Свёрточные нейронные сети |
-| `ML/lab09_GAN` | Генеративные состязательные сети |
+| `ML/lab01_python_basics` | Python basics |
+| `ML/lab02_EDA` | Exploratory data analysis |
+| `ML/lab03_GDA` | Gradient descent |
+| `ML/lab04_classification` | Classification |
+| `ML/lab05_DT` | Decision trees |
+| `ML/lab06_ensemble` | Ensemble methods |
+| `ML/lab07_DR` | Dimensionality reduction / clustering |
+| `ML/lab08_CNN` | Convolutional neural networks (CIFAR-10) |
+| `ML/lab09_GAN` | Generative adversarial networks (MNIST) |
 
-В каждой папке — код, отчёт, задания и теоретические материалы.
+Each folder typically includes source code (`.py`/`.ipynb`), a report (`report.pdf`), task descriptions, and supporting theory materials.
